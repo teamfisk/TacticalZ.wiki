@@ -1,7 +1,7 @@
 # Prerequisites
 
 ###  Boost 1.59.0
-Download and install: http://sourceforge.net/projects/boost/files/boost-binaries/1.59.0/boost_1_59_0-msvc-14.0-64.exe/download
+Download and install: http://sourceforge.net/projects/boost/files/boost-binaries/1.60.0/boost_1_60_0-msvc-14.0-64.exe/download
 
 Make sure your `BOOST_ROOT` environment variable is pointing to the root folder of your Boost installation.
 
